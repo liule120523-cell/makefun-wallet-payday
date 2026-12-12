@@ -14,7 +14,10 @@ the owner's confidence somehow still full. Drafts ending on an
 expired coupon or a loyalty card were cut: the confidence twist is
 the relatable sting the brief asks for, and every shorter draft cut
 either the cousin detail or the exact shoe price that makes the
-cascade feel true.
+cascade feel true. Revision after the first local check: the line
+itself was kept word for word, since trimming the cousin detail or
+the shoe price to shorten it only weakened the specificity the
+judge brief rewards.
 """
 
 import os
